@@ -49,7 +49,7 @@ git clone https://github.com/damiancclarke/phd.git
 make
 ```
 
-This will run the entire set of analysis code contained in the [Source](https://github.com/damiancclarke/morning-after-pill/tree/master/Source) file, and then compile the final pdf document using the results produced by these scripts.  In order to run all the code, it is assumed that you have git, make, R, LaTeX, Python and Stata installed.  If this is not the case, the first five of these can be installed for free at the command line (on Ubuntu) by typing:
+This will run the entire set of analysis code contained in the sourcefolder of each chapter, and then compile the final pdf document using the results produced by these scripts.  In order to run all the code, it is assumed that you have git, make, R, LaTeX, Python and Stata installed.  If this is not the case, the first five of these can be installed for free at the command line (on Ubuntu) by typing:
 
 ```Shell
 sudo apt-get install r-base r-base-dev texlive-full git
